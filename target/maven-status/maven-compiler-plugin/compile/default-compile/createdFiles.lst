@@ -1,0 +1,13 @@
+com\adtech\model\AdEvent.class
+com\adtech\producer\AdEventProducer.class
+com\adtech\Main.class
+com\adtech\consumer\RedisConsumerService.class
+com\adtech\streams\BoundedRocksDBConfig.class
+com\adtech\consumer\AggregateResultDeserializer.class
+com\adtech\consumer\RedisConsumerService$PendingWrite.class
+com\adtech\consumer\PostgresConsumerService$ParsedKey.class
+com\adtech\streams\AdAggregationTopology.class
+com\adtech\consumer\PostgresConsumerService.class
+com\adtech\Main$1.class
+com\adtech\streams\AggregateResult.class
+com\adtech\streams\JsonSerde.class
